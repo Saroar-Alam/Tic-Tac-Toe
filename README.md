@@ -6,7 +6,7 @@ arrays, loops, functions, and DOM events.
 
 ## Live Demo
 
-[Play the game here](https://github.com/Saroar-Alam/Tic-Tac-Toe.git)
+[Play the game here](https://github.com/Saroar-Alam/Tic-Tac-Toe)
 
 ## Features
 
