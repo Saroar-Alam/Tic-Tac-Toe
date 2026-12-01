@@ -6,7 +6,7 @@ arrays, loops, functions, and DOM events.
 
 ## Live Demo
 
-[Play the game here](https://github.com/Saroar-Alam/Tic-Tac-Toe/)
+[Play the game here](https://github.com/Saroar-Alam/Tic-Tac-Toe.git)
 
 ## Features
 
@@ -39,7 +39,7 @@ tic-tac-toe/
 
 1. Download or clone this repository:
    ```
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+   git clone https://github.com/Saroar-Alam/Tic-Tac-Toe.git
    ```
 2. Open the project folder.
 3. Double-click `index.html` to open it in your browser.
