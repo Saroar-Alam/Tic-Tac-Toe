@@ -77,9 +77,3 @@ No installation is needed.
 - [ ] Play against the computer
 - [ ] Dark mode toggle
 - [ ] Sound effects and animations
-
-## Author
-
-**Saroar**
-CSE Student, International Islamic University Chittagong (IIUC)
-GitHub: [@YOUR-USERNAME](https://github.com/Saroar-Alam)
